@@ -1,0 +1,22 @@
+{
+    "ty.disableLanguageServices": false,
+    "ruff.format.preview": false,
+    "python.terminal.useEnvFile": true,
+    "autoDocstring.startOnNewLine": true,
+    "autoDocstring.docstringFormat": "one-line-sphinx",
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.fixAll": "explicit",
+            "source.organizeImports": "explicit"
+        },
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "notebook.formatOnSave.enabled": true,
+    "notebook.codeActionsOnSave": {
+        "notebook.source.fixAll": "explicit",
+        "notebook.source.organizeImports": "explicit"
+    },
+    "python.languageServer": "None",
+    
+}
