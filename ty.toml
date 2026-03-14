@@ -1,2 +1,2 @@
 [environment]
-extra-paths = [".\\pkg_a",".\\pkg_a\\pkg_c",".\\pkg_a\\pkg_c\\pkg_d"]
+extra-paths = []

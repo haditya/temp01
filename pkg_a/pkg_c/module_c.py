@@ -1,4 +1,4 @@
-from pkg_d.module_d import ClassD
+from .pkg_d.module_d import ClassD
 
 
 class ClassC:
